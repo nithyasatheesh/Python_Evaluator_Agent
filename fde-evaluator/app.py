@@ -29,7 +29,7 @@ def check_password() -> bool:
     if st.session_state.get("auth_ok"):
         return True
     pwd = st.text_input("Password", type="password")
-    if pwd and hmac.compare_digest(pwd, expected):
+    if pwd and hmac.compare_digest(pwd.strip(), expected.strip()):
         st.session_state.auth_ok = True
         st.rerun()
     elif pwd:

@@ -1,4 +1,4 @@
-"""FDE Submission Evaluator – Streamlit app.
+"""Project Submission Evaluator – Streamlit app.
 
 Upload the assignment (starter zip / problem statement / rubric) and the learners'
 submissions zip. The app re-runs every exercise offline, diffs it against the starter,

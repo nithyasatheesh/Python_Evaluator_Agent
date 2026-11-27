@@ -1,1 +1,0 @@
-"""AI Assessment Evaluator package."""
